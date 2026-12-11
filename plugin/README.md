@@ -2,6 +2,13 @@
 
 一个 DSH 插件，把本机正在跑的 GitHub Overview 看板接给模型：装好之后模型多了一个 `github_overview` 工具，问「我仓库最近的访客」「npm 下载涨了没」「哪些人给我提了 PR」时它读真实数字，不再估。
 
+## 装
+
+```sh
+dsh plugin --profile desktop add dsh-github-overview   # 桌面版
+dsh plugin --profile web add dsh-github-overview       # dsh web
+```
+
 ## 装之前
 
 - 先让看板跑起来：`npx github-overview start`，或者打开桌面端。插件只跟 `127.0.0.1` 上已经监听的那一个实例说话。
