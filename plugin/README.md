@@ -36,3 +36,14 @@ dsh plugin --profile web add dsh-github-overview       # dsh web
 ## 口径
 
 插件只是转发看板算好的数，所以口径跟着看板：访客是 GitHub 的 14 天去重人数，不跨仓相加；浏览和克隆不相加；没采集的日子留空，不画成 0。
+
+## More from the same author
+
+Other DSH plugins published here, each with its install line: <https://regrevia.com/plugins/>
+
+If what you want is the whole seeing-and-acting set at once, one install brings four of them (`envoy-dsh`, `oxrail-dsh`, `dsh-unlag`, `dsh-inner-browser-use`):
+
+```bash
+dsh plugin --profile desktop add dsh-regrevia
+```
+
