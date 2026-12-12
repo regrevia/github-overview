@@ -134,3 +134,7 @@ GitHub 的 traffic 只保留最近 14 天，所以第一次运行就要开始存
 ## License
 
 MIT
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
